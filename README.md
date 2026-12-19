@@ -1,5 +1,13 @@
 # 📚 DocuMind AI
 
+## 🚀 Live Demo
+
+**Try DocuMind AI here:**
+
+[Launch DocuMind AI](https://documind-ai-yahye.streamlit.app)
+
+Upload a PDF document and ask questions about its content using AI.
+
 **An AI-powered PDF assistant built with Python, Streamlit, and OpenAI.**
 
 DocuMind AI allows users to upload PDF documents and ask questions about their content using Retrieval-Augmented Generation (RAG). It retrieves relevant document passages and generates answers with page references.
